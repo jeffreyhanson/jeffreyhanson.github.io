@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.3.3)  12 NOV 2026 07:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2025.3.3)  29 NOV 2026 08:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -352,6 +352,8 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 285.
 )
 \Hy@SectionHShift=\skip89
+) (/home/jeff/.TinyTeX/texmf-dist/tex/latex/setspace/setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
 ) (/home/jeff/.TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box59
@@ -414,8 +416,6 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks30
 \inpenc@posthook=\toks31
-) (/home/jeff/.TinyTeX/texmf-dist/tex/latex/setspace/setspace.sty
-Package: setspace 2022/12/04 v6.7b set line spacing
 ) (/home/jeff/.TinyTeX/texmf-dist/tex/generic/babel/babel.sty
 Package: babel 2025/02/14 v25.4 The multilingual framework for pdfLaTeX, LuaLaTeX and XeLaTeX
 \babel@savecnt=\count330
@@ -575,44 +575,44 @@ Package csquotes Info: Making character " active on input line 4.
 <envelope-o.png, id=4, 64.24pt x 64.24pt>
 File: envelope-o.png Graphic file (type png)
 <use envelope-o.png>
-Package pdftex.def Info: envelope-o.png  used on input line 13.
+Package pdftex.def Info: envelope-o.png  used on input line 11.
 (pdftex.def)             Requested size: 12.84776pt x 12.84776pt.
 <globe.png, id=7, 64.24pt x 64.24pt>
 File: globe.png Graphic file (type png)
 <use globe.png>
-Package pdftex.def Info: globe.png  used on input line 13.
+Package pdftex.def Info: globe.png  used on input line 11.
 (pdftex.def)             Requested size: 12.84776pt x 12.84776pt.
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 13.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 11.
 (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 13.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 13.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 13.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 13.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 13.
+(Font)              <12> on input line 11.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 13.
+(Font)              <8> on input line 11.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 13.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 13.
+(Font)              <6> on input line 11.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 13.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 11.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
@@ -621,23 +621,11 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 
 {/home/jeff/.TinyTeX/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/home/jeff/.TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc} <./envelope-o.png> <./globe.png>]
 
-[2
-
-]
+[2]
 
 [3]
 
 [4]
-Overfull \hbox (8.16339pt too wide) in paragraph at lines 128--129
-   [] \T1/lmr/bx/n/12 Han-son JO\T1/lmr/m/n/12 , Verís-simo A, Velo-Antón G, Mar-ques A, Camacho-Sanchez M, Martínez-
- []
-
-
-Overfull \hbox (8.16339pt too wide) in paragraph at lines 138--139
-   [] \T1/lmr/bx/n/12 Han-son JO\T1/lmr/m/n/12 , Mar-ques A, Verís-simo A, Camacho-Sanchez M, Velo-Antón G, Martínez-
- []
-
-
 
 [5]
 
@@ -646,19 +634,12 @@ Overfull \hbox (8.16339pt too wide) in paragraph at lines 138--139
 [7]
 
 [8]
-Overfull \hbox (19.95695pt too wide) in paragraph at lines 255--256
-   |[] \T1/lmr/m/n/12 An in-ter-ac-tive de-ci-sion sup-port tool for con-ser-va-tion plan-ning ([][]$\T1/lmtt/m/n/12 https : / / ncc . carleton .
- []
-
-
-
-[9]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 302.
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 333.
  (/home/jeff/.TinyTeX/texmf-dist/tex/latex/lm/ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 
-[10{/home/jeff/.TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] (./jeffrey-hanson-cv.aux)
+[9{/home/jeff/.TinyTeX/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] (./jeffrey-hanson-cv.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -668,17 +649,17 @@ Package rerunfilecheck Info: File `jeffrey-hanson-cv.out' has not changed.
  ) 
 Here is how much of TeX's memory you used:
  14058 strings out of 475129
- 222048 string characters out of 5765005
- 651583 words of memory out of 5000000
- 36813 multiletter control sequences out of 15000+600000
+ 222051 string characters out of 5765005
+ 658609 words of memory out of 5000000
+ 36814 multiletter control sequences out of 15000+600000
  583217 words of font info for 60 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
- 74i,5n,82p,814b,638s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 74i,5n,82p,1852b,633s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </home/jeff/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmbx12.pfb></home/jeff/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmr12.pfb></home/jeff/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmri12.pfb></home/jeff/.TinyTeX/texmf-dist/fonts/type1/public/lm/lmtt12.pfb>
-Output written on jeffrey-hanson-cv.pdf (10 pages, 145340 bytes).
+Output written on jeffrey-hanson-cv.pdf (9 pages, 149485 bytes).
 PDF statistics:
- 95 PDF objects out of 1000 (max. 8388607)
- 69 compressed objects within 1 object stream
- 11 named destinations out of 1000 (max. 500000)
+ 93 PDF objects out of 1000 (max. 8388607)
+ 68 compressed objects within 1 object stream
+ 10 named destinations out of 1000 (max. 500000)
  11 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -14,6 +14,7 @@ categories: publications
 * [Geary WL, Tulloch AIT, Doherty TS, Nimmo DG, Ritchie EG, **Hanson JO**, Maxwell MA, and Wayne AF (2026) Optimising fire and predator management for conservation. _Journal of Applied Ecology_, 63: e70256.](https://doi.org/10.1111/1365-2664.70256)
 * [Jiang Z-W, Xiao H-B, **Hanson JO**, Zeng Y, Wilcove DS, Schuerch M, Kirwan ML, Yan Q-F, Chen Y, and Ma L (2026) Safeguarding global terrestrial vertebrate species from future sea-level rise. _Science_, In press: 10.1126/science.aed5772.](https://doi.org/10.1126/science.aed5772)
 * [Khuu DT, Oldekop JA, **Hanson JO**, and Pritchard R (2026) Socially informed conservation priorities in Vietnam reveal major overlaps between biodiversity protection and human needs. _Communications Earth and Environment_, 7: 740.](https://doi.org/10.1038/s43247-026-03686-7)
+* [Morelli F, **Hanson JO**, and Benedetti Y (2026) Global biogeography of bird colours. _Journal of Biogeography_, 53: e70430.](https://doi.org/10.1111/jbi.70430)
 * [Neubert S, Richardson AJ, Metcalfe K, McGowan J, Possingham HP, Dabalà A, Buenafe KCV, Chapman M, Jung M, Visconti P, Everett JD, Dunn DC, Mohammadi A, Zhao J, and **Hanson JO** (2026) Advancing multi‐objective optimization in spatial planning. _Journal of Applied Ecology_, 63: e70617](https://doi.org/10.1111/1365-2664.70617)
 
 ### 2025

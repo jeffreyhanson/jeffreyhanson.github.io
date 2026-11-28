@@ -1,11 +1,11 @@
 % load packages
-\usepackage{amsmath,amsfonts,float,makecell,titletoc,tocloft,lineno,booktabs,subfiles,textcomp,blindtext,graphicx,natbib,url,hyperref}
+\usepackage{amsmath,amsfonts,float,makecell,titletoc,tocloft,lineno,booktabs,subfiles,textcomp,blindtext,graphicx,natbib,url,hyperref,setspace}
 \usepackage[explicit]{titlesec}
 \usepackage[T1]{fontenc}
 \usepackage[normalem]{ulem}
 \usepackage{lmodern}
 \usepackage[utf8]{inputenc}
-\usepackage[onehalfspacing]{setspace}
+\setstretch{1}
 \usepackage[english]{babel}
 \usepackage{etoolbox}
 \usepackage[left=0.75in,top=0.6in,right=0.75in,bottom=0.6in]{geometry}
@@ -15,7 +15,8 @@
 
 % list formatting
 \usepackage{enumitem}
-\setlist[description]{align=left,leftmargin=2.2cm,style=multiline,font=\normalfont}
+\setlist[description]{align=left,leftmargin=2.2cm,style=multiline,font=\normalfont,itemsep=-0.01em,after=\vspace{-10pt}}
+\setlist[itemize]{leftmargin=0.5cm,itemsep=-0.01em,after=\vspace{-10pt}}
 
 % pretty quotes
 \usepackage[autostyle=false, style=english]{csquotes}
@@ -28,7 +29,7 @@
 \makeatother
 
 % set length of space between paragraphs
-\setlength{\parskip}{1em}
+\setlength{\parskip}{0.5em}
 
 % allow breaks in equations
 \allowdisplaybreaks
@@ -39,14 +40,14 @@
   {}
   {1em}
   {#1}
-\titlespacing{\section}{0pt}{1.5em}{0.1em}
+\titlespacing{\section}{0pt}{0.2em}{0.1em}
 
 \titleformat{\subsection}[hang]
-  {\normalfont\fontsize{12}{14}\itshape}
+  {\normalfont\fontsize{12}{14}\bfseries}
   {}
   {1em}
   {#1}
-\titlespacing{\subsection}{0pt}{0.1em}{0.1em}
+\titlespacing{\subsection}{0pt}{0.1em}{0.05em}
 
 % disable paragraph indenting
 \setlength{\parindent}{0pt}
